@@ -1,0 +1,11 @@
+file = open("file_to_open.txt","r")
+file = file.read()
+words = file.split()
+endlist = list()
+for word in words:
+	x = word.capitalize()
+	endlist.append(x)
+	#print(x)
+#print(endlist)
+f = " ".join(endlist)
+print(f)

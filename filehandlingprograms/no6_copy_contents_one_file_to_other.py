@@ -1,0 +1,6 @@
+file1 = open("file_to_open.txt", "r")
+file2 = open("destination_file_for_copying.txt","w")
+file1r = file1.read()
+file2.write(file1r)
+file1.close()
+file2.close()

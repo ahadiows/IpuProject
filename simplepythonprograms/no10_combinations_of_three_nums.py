@@ -1,0 +1,10 @@
+n1 = input("Enter the first number")
+n2 = input("Enter the second number")
+n3 = input("Enter the third number")
+
+print(n1+n2+n3)
+print(n1+n3+n2)
+print(n2+n1+n3)
+print(n1+n3+n1)
+print(n3+n1+n2)
+print(n3+n2+n1)
